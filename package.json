@@ -1,0 +1,39 @@
+{
+  "name": "adb-airlink",
+  "version": "1.0.0",
+  "description": "A command-line tool to pair Android devices with a QR code, discover them over Wi-Fi, and manage wireless ADB connections.",
+  "keywords": [
+    "adb",
+    "android",
+    "wireless-debugging",
+    "react-native",
+    "expo",
+    "flutter",
+    "cli"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "adb-airlink": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.0",
+    "typescript": "5.9.3"
+  },
+  "dependencies": {
+    "qrcode-generator": "2.0.4"
+  }
+}

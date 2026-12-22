@@ -1,0 +1,6 @@
+List of devices attached
+emulator-5554          device product:sdk model:sdk device:emu transport_id:1
+adb-PIXEL9-QXjCrW._adb-tls-connect._tcp   device product:tokay model:Pixel_9 device:tokay transport_id:2
+[2001:db8::2]:35101   offline transport_id:3
+192.168.1.91:45123    unauthorized transport_id:4
+
