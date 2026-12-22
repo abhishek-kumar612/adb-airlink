@@ -2,6 +2,10 @@
   "name": "adb-airlink",
   "version": "1.0.0",
   "description": "A command-line tool to pair Android devices with a QR code, discover them over Wi-Fi, and manage wireless ADB connections.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhishek-kumar612/adb-airlink.git"
+  },
   "keywords": [
     "adb",
     "android",
